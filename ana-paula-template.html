@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ana Paula · Psicanálise Clínica</title>
+  <meta name="description" content="Um espaço seguro e focado na escuta analítica para o seu desenvolvimento pessoal. Atendimentos online e presenciais em Campinas." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F9F6F0',
+            sand:  '#F0E6D8',
+            taupe: '#D2C3B0',
+            clay:  '#A37656',
+            olive: '#6E664E',
+            ink:   '#2C2621',
+            muted: '#70675C',
+          },
+          fontFamily: {
+            serif:  ['"Playfair Display"', 'Georgia', 'serif'],
+            sans:   ['"Inter"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  
+  <style>
+    html { scroll-behavior: smooth; }
+    .reveal-effect {
+      animation: reveal 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body class="bg-cream text-ink font-sans antialiased selection:bg-taupe/30 reveal-effect relative">
+
+  <div class="absolute top-[35%] left-5 font-serif text-8xl text-taupe/5 pointer-events-none select-none hidden xl:block uppercase tracking-widest rotate-90 origin-left">
+    O Inconsciente
+  </div>
+
+  <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-taupe/20">
+    <div class="mx-auto max-w-7xl px-6">
+      
+      <nav class="hidden lg:flex items-center h-24 text-[0.68rem] xl:text-[0.72rem] tracking-[0.2em] uppercase text-muted">
+        <div class="flex-1 flex gap-6 xl:gap-8 justify-start items-center whitespace-nowrap">
+          <a href="#sobre" class="hover:text-clay transition-colors duration-300">Sobre</a>
+          <a href="#investigacao" class="hover:text-clay transition-colors duration-300">Reflexão</a>
+          <a href="#espelho" class="hover:text-clay transition-colors duration-300">O Espelho</a>
+        </div>
+        
+        <a href="#topo" class="shrink-0 px-6 xl:px-12 text-center leading-none group mx-auto">
+          <span class="block font-serif text-lg xl:text-xl tracking-[0.2em] text-ink group-hover:text-clay transition-colors duration-300">ANA PAULA</span>
+          <span class="block mt-1 text-[0.52rem] xl:text-[0.55rem] tracking-[0.3em] uppercase text-muted">Psicanálise Clínica</span>
+        </a>
+        
+        <div class="flex-1 flex gap-6 xl:gap-8 justify-end items-center whitespace-nowrap">
+          <a href="#especialidades" class="hover:text-clay transition-colors duration-300">Demandas</a>
+          <a href="#como-funciona" class="hover:text-clay transition-colors duration-300">Funcionamento</a>
+          <a href="#contato" class="ml-2 xl:ml-4 inline-block bg-clay text-cream px-4 xl:px-5 py-2.5 hover:bg-ink transition-colors duration-300">Contato</a>
+        </div>
+      </nav>
+
+      <div class="lg:hidden flex items-center justify-between h-20">
+        <a href="#topo">
+          <span class="block font-serif text-lg tracking-[0.2em] text-ink">ANA PAULA</span>
+          <span class="block text-[0.5rem] tracking-[0.25em] uppercase text-muted">Psicanálise Clínica</span>
+        </a>
+        <label for="menu-toggle" class="cursor-pointer p-2 text-ink" aria-label="Menu">
+          <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round"/></svg>
+        </label>
+      </div>
+    </div>
+    
+    <input id="menu-toggle" type="checkbox" class="peer hidden" />
+    <nav class="hidden peer-checked:block lg:hidden border-t border-taupe/20 bg-cream px-6 py-4 space-y-3 text-[0.75rem] tracking-[0.2em] uppercase text-muted">
+      <a href="#sobre" class="block py-2">Sobre</a>
+      <a href="#investigacao" class="block py-2">Reflexão</a>
+      <a href="#espelho" class="block py-2">O Espelho</a>
+      <a href="#especialidades" class="block py-2">Demandas</a>
+      <a href="#como-funciona" class="block py-2">Funcionamento</a>
+      <a href="#contato" class="block py-2 text-clay font-medium">Contato</a>
+    </nav>
+  </header>
+
+  <section id="topo" class="relative min-h-[calc(100vh-5rem)] flex items-center py-12 lg:py-20">
+    <div class="mx-auto max-w-7xl px-6 w-full grid lg:grid-cols-12 gap-12 lg:gap-8 xl:gap-12 items-center">
+      
+      <div class="lg:col-span-7 max-w-2xl order-2 lg:order-1">
+        <span class="text-[0.7rem] tracking-[0.3em] uppercase text-clay font-medium block mb-4 lg:mb-6">Campinas & Online</span>
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-normal leading-[1.2] lg:leading-[1.15] text-ink">
+          “Você é livre para fazer o que quer, mas é livre para <span class="italic text-clay">querer</span> o que quer?”
+        </h1>
+        <p class="mt-6 lg:mt-8 text-sm sm:text-base text-muted leading-relaxed max-w-xl">
+          Nem tudo o que governa suas escolhas está na superfície. Através de uma escuta analítica refinada, convido você a investigar o que está por trás dos seus sintomas e repetir caminhos mais conscientes.
+        </p>
+        <div class="mt-8 lg:mt-10 flex flex-col sm:flex-row gap-4 whitespace-nowrap">
+          <a href="#contato" class="bg-clay text-cream text-[0.7rem] tracking-[0.25em] uppercase text-center px-8 py-4 hover:bg-ink transition-colors duration-300 shadow-sm">
+            Agendar Sessão Inicial
+          </a>
+          <a href="#investigacao" class="border border-taupe text-ink text-[0.7rem] tracking-[0.25em] uppercase text-center px-8 py-4 hover:bg-sand/40 transition-colors duration-300">
+            Fazer uma Pausa
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 h-[350px] sm:h-[450px] lg:h-[520px] xl:h-[580px] bg-sand rounded-tl-[80px] lg:rounded-tl-[100px] rounded-br-[80px] lg:rounded-br-[100px] overflow-hidden shadow-sm border border-taupe/20 order-1 lg:order-2">
+        <img src="assets/img/Banner.webp" alt="Ana Paula - Psicanálise Clínica" class="w-full h-full object-cover opacity-95 hover:scale-105 transition-transform duration-1000" onerror="this.style.display='none'; this.parentNode.className+=' flex items-center justify-center text-muted italic text-xs'; this.parentNode.innerHTML='[Foto do Banner: Ela distraída com referências de psicanálise]'"/>
+      </div>
+    </div>
+  </section>
+
+  <section id="investigacao" class="bg-sand/20 py-20 lg:py-24 border-t border-taupe/20">
+    <div class="mx-auto max-w-4xl px-6 text-center">
+      <span class="text-[0.7rem] tracking-[0.3em] uppercase text-clay font-medium block mb-4">Sinais do Inconsciente</span>
+      <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-ink max-w-2xl mx-auto leading-tight">Perguntas que o cotidiano tenta silenciar:</h2>
+      
+      <div class="mt-12 lg:mt-16 space-y-6 sm:space-y-8 max-w-2xl mx-auto text-left">
+        <div class="border-l-2 border-clay/30 pl-4 sm:pl-6 py-2 hover:border-clay transition-colors duration-500 group">
+          <p class="font-serif text-lg sm:text-xl md:text-2xl text-ink/80 italic group-hover:text-ink transition-colors">"Você sente que opera no piloto automático, apenas cumprindo expectativas que nem sabe se são suas?"</p>
+        </div>
+        <div class="border-l-2 border-clay/30 pl-4 sm:pl-6 py-2 hover:border-clay transition-colors duration-500 group">
+          <p class="font-serif text-lg sm:text-xl md:text-2xl text-ink/80 italic group-hover:text-ink transition-colors">"A pressa e a rotina acelerada estão tentando calar o que o seu corpo já manifesta em forma de sintomas?"</p>
+        </div>
+        <div class="border-l-2 border-clay/30 pl-4 sm:pl-6 py-2 hover:border-clay transition-colors duration-500 group">
+          <p class="font-serif text-lg sm:text-xl md:text-2xl text-ink/80 italic group-hover:text-ink transition-colors">"Por que certos padrões de comportamento e relacionamentos insistem em se repetir na sua história?"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="espelho" class="py-20 lg:py-24 bg-cream border-t border-taupe/20 relative overflow-hidden">
+    <div class="mx-auto max-w-5xl px-6">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5">
+          <span class="text-[0.7rem] tracking-[0.3em] uppercase text-clay font-medium block mb-4">Interação</span>
+          <h2 class="font-serif text-2xl sm:text-3xl text-ink leading-tight mb-4 sm:mb-6">O que o traz ao divã hoje?</h2>
+          <p class="text-xs sm:text-sm text-muted leading-relaxed mb-6 sm:mb-8">Escolha a palavra que melhor ecoa o seu estado atual interno para iniciar uma reflexão silenciosa:</p>
+          
+          <div class="flex flex-wrap gap-2.5 sm:gap-3">
+            <button onclick="mudarReflexao('repeticao', this)" class="botao-espelho px-4 sm:px-5 py-3 border border-taupe text-[0.68rem] sm:text-xs tracking-wider uppercase bg-sand text-ink font-medium transition-all duration-300">A Repetição</button>
+            <button onclick="mudarReflexao('exaustao', this)" class="botao-espelho px-4 sm:px-5 py-3 border border-taupe text-[0.68rem] sm:text-xs tracking-wider uppercase bg-sand/20 text-muted hover:bg-sand/60 transition-all duration-300">A Exaustão</button>
+            <button onclick="mudarReflexao('silencio', this)" class="botao-espelho px-4 sm:px-5 py-3 border border-taupe text-[0.68rem] sm:text-xs tracking-wider uppercase bg-sand/20 text-muted hover:bg-sand/60 transition-all duration-300">O Silêncio</button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-sand/30 p-6 sm:p-10 rounded-br-[40px] sm:rounded-br-[60px] border border-taupe/30 min-h-[280px] sm:min-h-[260px] flex flex-col justify-between">
+          <div id="texto-dinamico" class="transition-all duration-500 opacity-100">
+            <p class="font-serif text-lg sm:text-xl text-ink italic leading-relaxed">"Geralmente tropeçamos nos mesmos erros e escolhas porque aquilo que não conseguimos lembrar ou elaborar através da fala, somos condenados a repetir em atos."</p>
+            <p class="text-xs text-clay uppercase tracking-widest mt-6 font-medium">— Sobre a Repetição</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-taupe/20 flex flex-col sm:flex-row gap-4 justify-between sm:items-center">
+            <span class="text-[0.65rem] text-muted tracking-wide uppercase">Quer falar sobre isto em sessão?</span>
+            <a href="#contato" class="text-xs text-clay font-medium hover:underline tracking-wider uppercase whitespace-nowrap">Dar o primeiro passo &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="py-20 lg:py-24 border-t border-taupe/20">
+    <div class="mx-auto max-w-7xl px-6 grid lg:grid-cols-12 gap-16 lg:gap-8 xl:gap-16 items-center">
+      
+      <div class="lg:col-span-6 grid grid-cols-12 gap-4 relative pb-12 lg:pb-0">
+        <div class="col-span-8 h-[280px] sm:h-[400px] bg-sand rounded-tl-[60px] sm:rounded-tl-[80px] overflow-hidden shadow-sm">
+          <img src="assets/img/sobre.webp" alt="Ana Paula" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentNode.innerHTML='<div class=\'p-4 text-center text-xs text-muted italic\'>[Sua Foto de Perfil]</div>'"/>
+        </div>
+        <div class="col-span-6 col-start-7 -mt-16 sm:-mt-24 h-[180px] sm:h-[280px] bg-taupe/30 rounded-br-[60px] sm:rounded-br-[80px] overflow-hidden shadow-md border-4 border-cream z-10">
+          <img src="assets/img/consultorio.webp" alt="Consultório" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentNode.innerHTML='<div class=\'p-4 text-center text-xs text-muted italic\'>[Foto do Consultório: Moderno/Rústico com Divã]</div>'"/>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 max-w-xl">
+        <span class="text-[0.7rem] tracking-[0.3em] uppercase text-clay font-medium block mb-4">A Analista</span>
+        <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl text-ink font-normal leading-tight">Olá, sou a Ana Paula</h2>
+        <div class="mt-6 space-y-4 text-sm text-muted leading-relaxed">
+          <p>Graduada em Psicologia e especialista em clínica, entendo a psicoterapia como um processo colaborativo único. Meu papel é caminhar ao seu lado, oferecendo escuta qualificada para decifrar padrões e clarear escolhas.</p>
+          <p>Aqui, suas dores não serão julgadas ou minimizadas. Encontraremos ferramentas práticas adaptadas à sua realidade para que você recupere o protagonismo da sua própria história.</p>
+        </div>
+        <div class="mt-8 pt-6 border-t border-taupe/30 text-xs text-muted tracking-wide">
+          CRP 06/XXXXX · Orientação Teórica: Psicanálise Contemporânea
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="especialidades" class="py-20 lg:py-24 bg-sand/30 border-y border-taupe/10">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="text-center max-w-xl mx-auto mb-12 sm:mb-16">
+        <span class="text-[0.7rem] tracking-[0.3em] uppercase text-clay font-medium block mb-4">Aplicações da Análise</span>
+        <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl text-ink">Manifestações do Sofrimento</h2>
+        <p class="mt-4 text-xs sm:text-sm text-muted">A clínica psicanalítica acolhe a singularidade de cada sintoma. Algumas das demandas mais frequentes no espaço terapêutico incluem:</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-cream border border-taupe/20 p-6 sm:p-8 hover:border-clay/40 transition-colors duration-300 rounded-sm">
+          <div class="w-8 h-8 rounded-full bg-sand flex items-center justify-center text-clay text-xs mb-6 font-medium">01</div>
+          <h3 class="font-serif text-lg text-ink font-medium mb-3">Ansiedade & Stress</h3>
+          <p class="text-xs text-muted leading-relaxed">Aprender a gerenciar pensamentos acelerados, sintomas físicos e pressões do cotidiano moderno.</p>
+        </div>
+        <div class="bg-cream border border-taupe/20 p-6 sm:p-8 hover:border-clay/40 transition-colors duration-300 rounded-sm">
+          <div class="w-8 h-8 rounded-full bg-sand flex items-center justify-center text-clay text-xs mb-6 font-medium">02</div>
+          <h3 class="font-serif text-lg text-ink font-medium mb-3">Depressão & Ânimo</h3>
+          <p class="text-xs text-muted leading-relaxed">Resgatar o sentido das atividades, tratar a apatia profunda e reestruturar a rotina com leveza.</p>
+        </div>
+        <div class="bg-cream border border-taupe/20 p-6 sm:p-8 hover:border-clay/40 transition-colors duration-300 rounded-sm">
+          <div class="w-8 h-8 rounded-full bg-sand flex items-center justify-center text-clay text-xs mb-6 font-medium">03</div>
+          <h3 class="font-serif text-lg text-ink font-medium mb-3">Transições de Vida</h3>
+          <p class="text-xs text-muted leading-relaxed">Apoio em momentos críticos como luto, separações, mudanças de carreira ou de cidade.</p>
+        </div>
+        <div class="bg-cream border border-taupe/20 p-6 sm:p-8 hover:border-clay/40 transition-colors duration-300 rounded-sm">
+          <div class="w-8 h-8 rounded-full bg-sand flex items-center justify-center text-clay text-xs mb-6 font-medium">04</div>
+          <h3 class="font-serif text-lg text-ink font-medium mb-3">Autoconhecimento</h3>
+          <p class="text-xs text-muted leading-relaxed">Investigar a própria personalidade, melhorar a autoestima e construir relações mais saudáveis.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="abordagem" class="bg-olive text-cream grid lg:grid-cols-12 items-stretch">
+    <div class="lg:col-span-6 px-6 sm:px-12 md:px-16 py-16 sm:py-20 flex flex-col justify-center max-w-2xl mx-auto lg:mx-0 lg:ml-auto">
+      <span class="text-[0.65rem] tracking-[0.3em] uppercase text-taupe font-medium block mb-3">Método de Trabalho</span>
+      <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl leading-tight">O Rigor Técnico por trás do Acolhimento</h2>
+      <div class="mt-8 sm:mt-10 space-y-6 text-xs sm:text-sm text-cream/80 max-w-lg">
+        <div class="flex gap-4">
+          <div class="mt-1 text-taupe shrink-0"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <h4 class="font-serif text-base text-cream mb-1">A Escuta Analítica</h4>
+            <p class="text-xs text-cream/70">Investigação profunda do inconsciente através da fala livre, identificando a origem dos sintomas.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="mt-1 text-taupe shrink-0"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <h4 class="font-serif text-base text-cream mb-1">Sigilo Absoluto</h4>
+            <p class="text-xs text-cream/70">Garantia estrita de confidencialidade e privacidade em total conformidade com o código do CFP.</p>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="mt-1 text-taupe shrink-0"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div>
+            <h4 class="font-serif text-base text-cream mb-1">Ritmo Singular</h4>
+            <p class="text-xs text-cream/70">O processo avança no seu tempo, respeitando seus limites psicológicos e emocionais.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-6 h-[250px] sm:h-[350px] lg:h-auto min-h-[300px] bg-ink/30 relative">
+      <img src="assets/img/avordagem.webp" alt="Atendimento" class="w-full h-full object-cover mix-blend-multiply opacity-80" onerror="this.style.display='none'; this.parentNode.className+=' flex items-center justify-center text-cream/60 italic text-xs'; this.parentNode.innerHTML='[Foto da Abordagem: Escuta / Anotações ligadas à Psicanálise]'"/>
+    </div>
+  </section>
+
+  <section id="como-funciona" class="py-20 lg:py-24 bg-cream">
+    <div class="mx-auto max-w-7xl px-6 text-center">
+      <span class="text-[0.7rem] tracking-[0.3em] uppercase text-clay font-medium block mb-4">Etapas</span>
+      <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl text-ink mb-12 sm:mb-16">Como funciona a jornada?</h2>
+      <div class="grid md:grid-cols-3 gap-10 md:gap-6 xl:gap-12 max-w-4xl mx-auto text-left">
+        <div class="relative space-y-2">
+          <span class="font-serif text-4xl sm:text-5xl text-taupe/40 block mb-2 sm:mb-4">01</span>
+          <h3 class="text-base font-medium text-ink mb-2">Primeiro Contato</h3>
+          <p class="text-xs text-muted leading-relaxed">Você clica no botão do WhatsApp, conversamos brevemente para alinhar os horários disponíveis e tirar suas dúvidas contratuais iniciais.</p>
+        </div>
+        <div class="relative space-y-2">
+          <span class="font-serif text-4xl sm:text-5xl text-taupe/40 block mb-2 sm:mb-4">02</span>
+          <h3 class="text-base font-medium text-ink mb-2">Sessão Inicial</h3>
+          <p class="text-xs text-muted leading-relaxed">Um encontro de 50 minutos (online ou presencial) focado em compreender sua demanda principal e desenhar os objetivos do tratamento.</p>
+        </div>
+        <div class="relative space-y-2">
+          <span class="font-serif text-4xl sm:text-5xl text-taupe/40 block mb-2 sm:mb-4">03</span>
+          <h3 class="text-base font-medium text-ink mb-2">Processo Terapêutico</h3>
+          <p class="text-xs text-muted leading-relaxed">Sessões semanais contínuas onde nos aprofundamos nas suas questões, gerando transformações sustentáveis e graduais a longo prazo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato" class="bg-ink text-cream/80">
+    <div class="mx-auto max-w-7xl px-6 py-16 grid md:grid-cols-12 gap-12 items-start">
+      <div class="md:col-span-5">
+        <p class="font-serif text-2xl tracking-[0.15em] text-cream">ANA PAULA</p>
+        <p class="text-[0.6rem] tracking-[0.25em] uppercase mt-2 text-taupe">Psicóloga Clínica · CRP 06/XXXXX</p>
+        <p class="text-xs mt-4 leading-relaxed text-cream/60 max-w-xs">
+          Acolhimento qualificado em Campinas e para brasileiros espalhados por todo o mundo via atendimento online.
+        </p>
+      </div>
+
+      <div class="md:col-span-3">
+        <p class="text-[0.65rem] tracking-[0.25em] uppercase text-clay font-medium mb-4">Navegação</p>
+        <ul class="space-y-2 text-xs text-cream/60">
+          <li><a href="#sobre" class="hover:text-cream transition-colors">Sobre mim</a></li>
+          <li><a href="#especialidades" class="hover:text-cream transition-colors">Especialidades</a></li>
+          <li><a href="#abordagem" class="hover:text-cream transition-colors">Abordagem Clínica</a></li>
+          <li><a href="#como-funciona" class="hover:text-cream transition-colors">Como funciona</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4">
+        <p class="text-[0.65rem] tracking-[0.25em] uppercase text-clay font-medium mb-4">Agendamentos</p>
+        <a href="https://wa.me/5519990000000?text=Olá%20Ana%20Paula,%20gostaria%20de%20saber%20mais%20informações%20sobre%20as%20sessões%20de%20psicoterapia." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-clay text-cream text-xs tracking-wider uppercase px-6 py-3.5 hover:bg-cream hover:text-ink transition-colors w-full justify-center font-medium whitespace-nowrap">
+          Iniciar Conversa no WhatsApp
+          <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <p class="text-[0.65rem] mt-4 leading-relaxed text-cream/40 border-t border-cream/10 pt-4">
+          Aviso importante: Este canal não realiza atendimentos emergenciais. Em caso de crise aguda, busque a UPA/Pronto Socorro mais próximo ou contate o CVV pelo telefone 188.
+        </p>
+      </div>
+    </div>
+    <div class="border-t border-cream/10 py-6 text-center text-[0.65rem] tracking-wide text-cream/30">
+      &copy; <span id="ano-atual"></span> Ana Paula · Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+
+    const reflexoes = {
+      repeticao: {
+        texto: `"Geralmente tropeçamos nos mesmos erros e escolhas porque aquilo que não conseguimos lembrar ou elaborar através da fala, somos condenados a repetir em atos."`,
+        autor: "— Sobre a Repetição"
+      },
+      exaustao: {
+        texto: `"A estafa mental moderna raramente vem de fazer coisas a mais. Ela nasce do peso de carregar desejos silenciados e tentar sustentar uma fachada idealizada que não nos pertence."`,
+        autor: "— Sobre a Exaustão"
+      },
+      silencio: {
+        texto: `"O silêncio na análise não é ausência de conteúdo. Muitas vezes, é nas pausas e no vazio das palavras que os maiores insights inconscientes começam a tomar forma."`,
+        autor: "— Sobre o Silêncio"
+      }
+    };
+
+    function mudarReflexao(chave, elemento) {
+      const box = document.getElementById('texto-dinamico');
+      box.style.opacity = 0;
+      
+      setTimeout(() => {
+        box.innerHTML = `
+          <p class="font-serif text-lg sm:text-xl text-ink italic leading-relaxed">${reflexoes[chave].texto}</p>
+          <p class="text-xs text-clay uppercase tracking-widest mt-6 font-medium">${reflexoes[chave].autor}</p>
+        `;
+        box.style.opacity = 1;
+      }, 300);
+
+      document.querySelectorAll('.botao-espelho').forEach(btn => {
+        btn.classList.remove('bg-sand', 'text-ink', 'font-medium');
+        btn.classList.add('bg-sand/20', 'text-muted');
+      });
+      elemento.classList.remove('bg-sand/20', 'text-muted');
+      elemento.classList.add('bg-sand', 'text-ink', 'font-medium');
+    }
+  </script>
+</body>
+</html>
